@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import confetti from "canvas-confetti";
 
-const NOMBRE_HIJA = "Mayisa"; // 👈 Cambia esto por el nombre de tu hija
+const NOMBRE_HIJA = "Papoy"; // 👈 Cambia esto por el nombre de tu hija
 const NOMBRE_ESPOSA = "Amorcito"; // 👈 Cambia esto por el nombre de tu esposa
 const MI_WHATSAPP = "526278897648"; // 👈 Tu número (52 + 10 dígitos, sin espacios)
 
