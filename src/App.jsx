@@ -3,7 +3,7 @@ import confetti from "canvas-confetti";
 
 const NOMBRE_HIJA = "Mayisa"; // 👈 Cambia esto por el nombre de tu hija
 const NOMBRE_ESPOSA = "Amorcito"; // 👈 Cambia esto por el nombre de tu esposa
-const MI_WHATSAPP = "526275297648"; // 👈 Tu número (52 + 10 dígitos, sin espacios)
+const MI_WHATSAPP = "526278897648"; // 👈 Tu número (52 + 10 dígitos, sin espacios)
 
 const INVITADAS = `${NOMBRE_HIJA} y ${NOMBRE_ESPOSA}`;
 
