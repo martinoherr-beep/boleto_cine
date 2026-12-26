@@ -73,8 +73,8 @@ export default function App() {
 
   if (!abierto) {
     return (
-      <div className="min-h-screen bg-zinc-950 text-white flex items-center justify-center p-5">
-        <div className="w-full max-w-sm">
+      <div className="w-full min-h-dvh bg-zinc-950 text-white flex flex-col items-center justify-center p-5">
+        <div className="w-full max-w-sm mx-auto">
           <p className="text-center text-amber-400 text-xs font-semibold tracking-[0.25em] uppercase mb-4">
             Invitación Especial para {INVITADAS}
           </p>
